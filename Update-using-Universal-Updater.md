@@ -1,0 +1,176 @@
+# // Windows 10 Mobile Build 16212 Upgrade Guide.
+
+*Very important note to acknowledge:*
+*This is still PROOF OF CONCEPT, You will encounter some bugs/issues/lack of features! this is not a Daily Driver build!*
+
+### Tools needed:
+
+- [Universal Updater](https://www.youtube.com/watch?v=pFM27v2jCHk&ab_channel=WindOSFone)
+
+- 16212 Cab Pack  (https://mega.nz/folder/4gIjAI6A#XjA5H3oP46pTZBhe2U1wgw) either rs_xbox or rs_iot)
+
+- iutool/getdulogs for if errors happen
+
+- Bootloader Locked (Relocking won't work, flash FFU and start from there if you are Unlocked)
+
+- Deploy from W10M build 10.0.14393.xxxx
+
+- Download [Production Signed Developer Menu](https://www.dropbox.com/s/fc207899up9hvci/developermenu.efi?dl=1), [Flight Signing Certificate](https://www.dropbox.com/s/d90jhculq3h7s0d/SbcpFlightToken.p7b?dl=1) and [RCS Feature Removal cab](https://www.dropbox.com/s/5yhu9jxg2ziy1wl/Microsoft.MS_RCS_FEATURE_PACK.MainOS.cab?dl=1)
+
+  
+
+## Notes:
+
+- I recommend copying all cabs in your chosen pack into a single folder. i.e: copy the contents of "Merged" "mobilecore" and "retail"  into a single folder.
+- I recommend removing the 3 Platform Manifest cabs mentioned below from your cab pack for ease. 
+- A Hard reset is required to make Microsoft Edge work, but breaks Action Center and Developer Mode being active
+- Upgrading to 16212 with CShell XAML will cause any applications previously installed to not show on the Start menu. Only 'New' apps show
+- Microsoft Store does NOT work, we've tried several versions and no joy
+- Developer Mode cannot be toggled through settings
+- Text artifacts will occur on non en-US locale
+- No Silverlight (XAP) support
+- Use Device Portal to install an app like Interop, W10M Group App or UWP Package Installer to make installing apps easier
+- There is no Notification Gesture. tap the Notification bar to open.
+- If you are using Windows 8/8.1 you need this bcdedit.exe from Windows 10 *Link soon
+- **DO NOT UNLOCK BOOTLOADER ONCE UPGRADED TO 16212, YOU WILL GET BSOD.**
+
+
+
+## Non-x50 Device Guide:
+
+- Flash original FFU
+- Upgrade to 14393.xxxx
+- Interop Unlock your device and enable System access over MTP USB or deploy [Storage Explorer XAP](https://www.dropbox.com/s/90ca5ijef1tw9kb/Storage_Explorer.xap?dl=0) if you cannot use MTP
+- Navigate to `C:\EFIESP\Windows\System32\Boot` on the device and copy/replace `resetphone.efi` with the Production Dev Menu , backing up the original file.
+- Safely eject device, and shut down the device. Hold Vol - and Power to load the Dev Menu, enter Mass Storage Mode.
+- Apply Flight Signing Certificate and BCD edit (Replace F:\ with your device's EFIESP drive):
+
+  - `bcdedit /store "F:\efi\microsoft\boot\bcd" /set {default} flightsigning on`
+
+  - Copy `sbcpflighttoken.p7b` to `F:\efi\microsoft\boot\policies`
+  - Safely eject device, and boot normally
+- Set date to 2nd June 2017
+- Open Universal Updater and connect you Phone
+- Then choose to Manually select files. Navigate to where you keep 16212 cabs
+- Wait for packages to filter to the Updater
+- *Before sending update to the device*: Copy the Shell cabs to the Universal Updater\device\Packages directory for your phone. (More on this below).
+- *Before sending update to the device*:  Make sure these 3 are NOT going to be pushed to the phone (read notes for a tip)
+  - `Microsoft.MICROSOFTPHONEFM.PlatformManifest.EFIESP.cab`
+    `Microsoft.MICROSOFTPHONEFM.PlatformManifest.MainOS.cab`
+    `Microsoft.MICROSOFTPHONEFM.PlatformManifest.UpdateOS.cab`
+- Continue and the Update should be pushed to the device and install.
+
+
+
+## x50 Device Guide:
+
+- Flash original FFU
+- Interop Unlock your device and enable System access over MTP USB or deploy [Storage Explorer XAP](https://www.dropbox.com/s/90ca5ijef1tw9kb/Storage_Explorer.xap?dl=0).
+- Navigate to `C:\EFIESP\Windows\System32\Boot` on the device and copy/replace `resetphone.efi` with the Production Dev Menu 
+- Shut down the device. Hold Vol - and Power to load the Dev Menu, enter Mass Storage Mode.
+- Apply Flight Signing Certificate and BCD edit (Replace F:\ with your device's EFIESP drive):
+
+  - `bcdedit /store "F:\efi\microsoft\boot\bcd" /set {default} flightsigning on`
+
+  - Copy `sbcpflighttoken.p7b` to `F:\efi\microsoft\boot\policies`
+  - Safely eject device, and boot normally
+- Manually update to 14393.xxxx including the RCS Removal cab when you push the update.. make sure to remove `Microsoft.MS_RCS_FEATURE_PACK.MainOS.cab` if it's already in your 14393 cab folder before deploying. Replace if it asks.
+- When 14393.xxx has installed, set the date to 2nd June 2017
+- Open Universal Updater and connect you Phone
+- Then choose to Manually select files. Navigate to where you keep 16212 cabs
+- Wait for packages to filter to the Updater
+- *Before sending update to the device*: Copy the Shell cabs to the Phone Updater/Universal Updater Packages directory for your phone. (More on this below).
+- *Before sending update to the device*:  Make sure these 3 are NOT going to be pushed to the phone
+  - `Microsoft.MICROSOFTPHONEFM.PlatformManifest.EFIESP.cab`
+    `Microsoft.MICROSOFTPHONEFM.PlatformManifest.MainOS.cab`
+    `Microsoft.MICROSOFTPHONEFM.PlatformManifest.UpdateOS.cab`
+- Continue and the Update should be pushed to the device and install.
+
+
+
+### Errors:
+
+If you receive error Preparing the update in the phone, send your "ImgUpd*.log" files:
+
+- Open iutool's folder in Admin Command Prompt
+- `getdulogs -o .\DevLogs.cab && .\DevLogs.cab`
+- Explorer will open the log cab, extract ImgUpd*.log(s), then send here.
+- If you boot to a black screen (bootloop) you may have left the Platform Manifests, restore with WPInternals.
+
+
+
+## Update Errors
+
+Coming soon
+
+
+
+## Shell Cabs:
+
+We can choose from 3 Packages: CShell XAML, CShell Splash, and Splash Shell. It's down to you what you want, just don't apply all 3 shells!
+
+- Splash Shell - This is what everyone already uses, this is the 'normal'/'default' Start menu for W10M 15254 and below
+
+  `Microsoft.MS_SPLASHSHELL.MainOS.cab`
+
+- CShell XAML - This is the CShell based on XAML start, it includes a new Action Center, Start Menu interactions etc.
+
+​       `Microsoft.MS_CSHELL.MainOS.cab`
+​       `Microsoft.MS_CSHELL.MainOS_Lang_en-US.cab`
+​       `Microsoft.MS_CSHELLXAMLSTART.MainOS.cab`
+
+- CShell Splash - This is based on Splash Shell but includes some small visual differences from CShell XAML, just no extra features.
+
+  `Microsoft.MS_CSHELL.MainOS.cab`
+  `Microsoft.MS_CSHELL.MainOS_Lang_en-US.cab`
+  `Microsoft.MS_CSHELLSPLASHSTART.MainOS.cab`
+
+
+
+## Known Issues
+
+- CShell sometime hangs
+- Phone may take a while to unlock after a long sleep/screen off time
+- Bluetooth "Pair device popup" and similar popups don't show
+- Developer Mode can't be enabled through Settings App
+- Hard Resetting breaks Action Center Toggles and Wallpaper
+- Unable to find a working MS Store, Use W10M Group App Instead
+- Performance varies on device/soc
+- Bugs in transparency/acrylic effects 
+- Cannot set wallpaper
+
+
+
+## FAQ
+
+Q) How to enable Developer Mode?
+
+A) Interop Unlock, and Apply this Registry Edit:
+
+ ```
+[HKEY_LOCAL_MACHINE\RTSoft\Microsoft\Windows\CurrentVersion\AppModelUnlock]
+"AllowAllTrustedApps"=dword:00000001
+"AllowDevelopmentWithoutDevLicense"=dword:00000001
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Windows\Appx]
+"AllowAllTrustedApps"=dword:00000001
+"AllowDevelopmentWithoutDevLicense"=dword:00000001
+ ```
+
+
+Q) Microsoft Edge doesn't work, how to fix?
+
+A) For now we have to Hard Reset to fix Edge, but you will loose Action Center (See FAQ)
+
+
+
+Q) My Action Center Toggle are missing after Hard Reset, What can I do?
+
+A) No much at the moment, we are working on how to restore the toggles
+
+
+
+
+Q) Does this build allow Whatsapp etc?
+
+A) No.
