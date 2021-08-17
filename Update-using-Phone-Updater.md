@@ -34,15 +34,13 @@ I will not be responsible for any damage done to devices, as with all test build
 
 
 
-## Non x50 Devices:
+## x50 Device Guide:
 
 Make sure to enable Advanced Settings 
 
 - Flash original FFU
-- Manually update to 14393.
-
-- Upgrade to Build 14898.1000 (just one file)
-- After upgrading to 14898.1000, Interop Unlock your device and enable System access over MTP USB or deploy [Storage Explorer XAP](https://www.dropbox.com/s/90ca5ijef1tw9kb/Storage_Explorer.xap?dl=0) if you cannot use MTP
+- Update to 14393.xxxx
+- Interop Unlock your device and enable System access over MTP USB or deploy [Storage Explorer XAP](https://www.dropbox.com/s/90ca5ijef1tw9kb/Storage_Explorer.xap?dl=0) if you cannot use MTP
 - Navigate to `C:\EFIESP\Windows\System32\Boot` on the device and copy/replace `resetphone.efi` with the Production Dev Menu , backing up the original file.
 - Safely eject device, and shut down the device. Hold Vol - and Power to load the Dev Menu, enter Mass Storage Mode.
 - Apply Flight Signing Certificate and BCD edit (Replace F:\ with your device's EFIESP drive):
@@ -51,8 +49,8 @@ Make sure to enable Advanced Settings
 
   - Copy `sbcpflighttoken.p7b` to `F:\efi\microsoft\boot\policies`
   - Safely eject device, and boot normally
-  - Disable MTP as it can slow the transfer of the update
-- Set date to 2nd June 2017
+- Re-Open Phone Updater, upgrade to build 14898.1000 (just one file)
+- After upgrading to 14898.1000, set date to 2nd June 2017
 - Open Phone Updater and connect you Phone
 - Then choose to upgrade to build 15063.16212
 - Wait for packages to be downloaded and send to your phone 
@@ -60,7 +58,7 @@ Make sure to enable Advanced Settings
 
 
 
-## x50 Device Guide:
+## Non-x50 Device Guide:
 
 Make sure to enable Advanced Settings 
 
@@ -75,7 +73,6 @@ Make sure to enable Advanced Settings
 
   - Copy `sbcpflighttoken.p7b` to `F:\efi\microsoft\boot\policies`
   - Safely eject device, and boot normally
-- Upgrade to Build 14898.1000 (just one file)
 - Set Date to 2nd June 2017
 - Open Phone Updater again and connect you Phone
 - Then choose to upgrade to build 15063.16212
