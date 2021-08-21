@@ -51,6 +51,7 @@ Make sure to enable Advanced Settings
 
   - Copy `sbcpflighttoken.p7b` to `F:\efi\microsoft\boot\policies`
   - Safely eject device, and boot normally
+- Set Date and Time to 4th August 2016
 - Update to 14393.16212      (This is just 14393.2551 but Including RCS Removal Cab)
 - After Updating to set date to 2nd June 2017
 - Open Phone Updater and connect you Phone
