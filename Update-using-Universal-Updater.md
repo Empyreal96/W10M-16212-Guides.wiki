@@ -78,6 +78,7 @@ I will not be responsible for any damage done to devices, as with all test build
 
   - Copy `sbcpflighttoken.p7b` to `F:\efi\microsoft\boot\policies`
   - Safely eject device, and boot normally
+- Set Date to 4th August 2016
 - Manually update to 14393.xxxx including the RCS Removal cab when you push the update.. make sure to remove `Microsoft.MS_RCS_FEATURE_PACK.MainOS.cab` if it's already in your 14393 cab folder before deploying. Replace if it asks.
 - When 14393.xxx has installed, set the date to 2nd June 2017
 - Open Universal Updater and connect you Phone
