@@ -1,4 +1,5 @@
 # // Windows 10 Mobile Build 16212 Upgrade Guide (Phone Updater).
+
 ## // Currently work in progress/not complete
 
 *Very important note to acknowledge:*
@@ -41,7 +42,6 @@ I will not be responsible for any damage done to devices, as with all test build
 Make sure to enable Advanced Settings 
 
 - Flash original FFU
-- Update to 14393.xxxx
 - Interop Unlock your device and enable System access over MTP USB or deploy [Storage Explorer XAP](https://www.dropbox.com/s/90ca5ijef1tw9kb/Storage_Explorer.xap?dl=0) if you cannot use MTP
 - Navigate to `C:\EFIESP\Windows\System32\Boot` on the device and copy/replace `resetphone.efi` with the Production Dev Menu , backing up the original file.
 - Safely eject device, and shut down the device. Hold Vol - and Power to load the Dev Menu, enter Mass Storage Mode.
@@ -51,8 +51,8 @@ Make sure to enable Advanced Settings
 
   - Copy `sbcpflighttoken.p7b` to `F:\efi\microsoft\boot\policies`
   - Safely eject device, and boot normally
-- Re-Open Phone Updater, upgrade to build 14898.1000 (just one file)
-- After upgrading to 14898.1000, set date to 2nd June 2017
+- Update to 14393.16212      (This is just 14393.2551 but Including RCS Removal Cab)
+- After Updating to set date to 2nd June 2017
 - Open Phone Updater and connect you Phone
 - Then choose to upgrade to build 15063.16212
 - Wait for packages to be downloaded and send to your phone 
@@ -95,9 +95,19 @@ If you receive error Preparing the update in the phone, send your "ImgUpd*.log" 
 
 
 
+## Recommendations after Upgrading
+
+- Use Device Portal over USB/Local Wifi to Install Interop Tools or W10M Group App to allow App Installation on device. Windows App Installer doesn't show/work.
+
+  
+
+
+
 ## Update Errors
 
-Coming soon
+- **0x800b010a = Signature Verification Issue**: enable flight signing
+- **0x800b0101 = Incorrect Date and Time** = Change date
+- **0x80188306 = File Collision Detected or Files Not Found** = Include the RCS cab when updating to 14393 and/or Make sure cab list is complete and matches InstalledPackages.csv.
 
 
 
