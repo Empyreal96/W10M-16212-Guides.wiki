@@ -103,9 +103,17 @@ If you receive error Preparing the update in the phone, send your "ImgUpd*.log" 
 
 
 
+## Recommendations after Upgrading
+
+- Use Device Portal over USB/Local Wifi to Install Interop Tools or W10M Group App to allow App Installation on device. Windows App Installer doesn't show/work.
+
+  
+
 ## Update Errors
 
-Coming soon
+- **0x800b010a = Signature Verification Issue**: enable flight signing
+- **0x800b0101 = Incorrect Date and Time**: Change date
+- **0x80188306 = File Collision Detected or Files Not Found**: Include the RCS cab when updating to 14393 and/or Make sure cab list is complete and matches InstalledPackages.csv.
 
 
 
