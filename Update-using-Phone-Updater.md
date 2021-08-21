@@ -9,7 +9,7 @@ I will not be responsible for any damage done to devices, as with all test build
 
 ### Tools needed:
 
-- Phone Updater
+- Phone Updater (Link soon)
 
 - Bootloader Locked (Relocking won't work, flash FFU and start from there if you are Unlocked)
 
