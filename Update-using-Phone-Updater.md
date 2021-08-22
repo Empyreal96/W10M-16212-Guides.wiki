@@ -1,6 +1,6 @@
 # // Windows 10 Mobile Build 16212 Upgrade Guide (Phone Updater).
 
-## // Currently work in progress/not complete
+## // Currently work in progress/not complete. Updates will be applied frequently to this guide
 
 *Very important note to acknowledge:*
 *This is still PROOF OF CONCEPT, You will encounter some bugs/issues/lack of features! this is not a Daily Driver build!* 
@@ -44,12 +44,10 @@ Make sure to enable Advanced Settings
 - Flash original FFU
 - Interop Unlock your device and enable System access over MTP USB or deploy [Storage Explorer XAP](https://www.dropbox.com/s/90ca5ijef1tw9kb/Storage_Explorer.xap?dl=0) if you cannot use MTP
 - Navigate to `C:\EFIESP\Windows\System32\Boot` on the device and copy/replace `resetphone.efi` with the Production Dev Menu , backing up the original file.
-- Safely eject device, and shut down the device. Hold Vol - and Power to load the Dev Menu, enter Mass Storage Mode.
-- Apply Flight Signing Certificate and BCD edit (Replace F:\ with your device's EFIESP drive):
-
-  - `bcdedit /store "F:\efi\microsoft\boot\bcd" /set {default} flightsigning on`
-
-  - Copy `sbcpflighttoken.p7b` to `F:\efi\microsoft\boot\policies`
+- Shut Down the Device, when the manufacturer logo is shown, keep pressing **Volume -** button until Developer menu appears, then use **Power** button to select **USB Mass Storage Mode**
+- Apply Flight Signing Certificate and BCD edit (Replace F:\ with your device's MainOS drive):
+  - `bcdedit /store "F:\EFIESP\efi\microsoft\boot\bcd" /set {default} flightsigning on`
+  - Copy `sbcpflighttoken.p7b` to `F:\EFIESP\efi\microsoft\boot\policies`
   - Safely eject device, and boot normally
 - Set Date and Time to 4th August 2016
 - Update to 14393.16212      (This is just 14393.2551 but Including RCS Removal Cab)
@@ -69,16 +67,14 @@ Make sure to enable Advanced Settings
 - Manually update to 14393.
 - Interop Unlock your device and enable System access over MTP USB or deploy [Storage Explorer XAP](https://www.dropbox.com/s/90ca5ijef1tw9kb/Storage_Explorer.xap?dl=0)  if you cannot use MTP
 - Navigate to `C:\EFIESP\Windows\System32\Boot` on the device and copy/replace `resetphone.efi` with the Production Dev Menu, Back up the original file.
-- Shut down the device. Hold Vol - and Power to load the Dev Menu, enter Mass Storage Mode.
-- Apply Flight Signing Certificate and BCD edit (Replace F:\ with your device's EFIESP drive):
-
-  - `bcdedit /store "F:\efi\microsoft\boot\bcd" /set {default} flightsigning on`
-
-  - Copy `sbcpflighttoken.p7b` to `F:\efi\microsoft\boot\policies`
+- Shut Down the Device, when the manufacturer logo is shown, keep pressing **Volume -** button until Developer menu appears, then use **Power** button to select **USB Mass Storage Mode**
+- Apply Flight Signing Certificate and BCD edit (Replace F:\ with your device's MainOS drive):
+  - `bcdedit /store "F:\EFIESP\efi\microsoft\boot\bcd" /set {default} flightsigning on`
+  - Copy `sbcpflighttoken.p7b` to `F:\EFIESP\efi\microsoft\boot\policies`
   - Safely eject device, and boot normally
-- Set Date to 2nd June 2017
+- Set Date to **2nd June 2017**
 - Open Phone Updater again and connect you Phone
-- Then choose to upgrade to build 15063.16212
+- Then choose to upgrade to build **15063.16212**
 - Wait for packages to be downloaded and send to your phone 
 - Continue and the Update should be pushed to the device and install.
 
@@ -99,6 +95,10 @@ If you receive error Preparing the update in the phone, send your "ImgUpd*.log" 
 ## Recommendations after Upgrading
 
 - Use Device Portal over USB/Local Wifi to Install Interop Tools or W10M Group App to allow App Installation on device. Windows App Installer doesn't show/work.
+
+- After connecting to the Internet, some Apps will still update/install. This can take a while so let the phone complete app installation for better results.
+
+- 
 
   
 
@@ -123,17 +123,6 @@ We can choose from 3 Packages: CShell XAML, CShell Splash, and Splash Shell. It'
 - CShell Splash - This is based on Splash Shell but includes some small visual differences from CShell XAML, just no extra features.
 
 
-
-## Known Issues
-
-- CShell sometime hangs
-- Phone may take a while to unlock after a long sleep/screen off time
-- Bluetooth "Pair device popup" and similar popups don't show
-- Developer Mode can't be enabled through Settings App
-- Hard Resetting breaks Action Center Toggles and Wallpaper
-- Unable to find a working MS Store, Use W10M Group App Instead
-- Performance varies on device/soc
-- Bugs in transparency/acrylic effects 
 
 
 
