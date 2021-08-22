@@ -7,6 +7,8 @@
 
 I will not be responsible for any damage done to devices, as with all test builds there is a risk.
 
+### Please read [Known Issues (WIP)] (https://github.com/Empyreal96/W10M-16212-Guides/wiki/Known-Issues) before continuing.
+
 ### Tools needed:
 
 - Phone Updater (Link soon)
