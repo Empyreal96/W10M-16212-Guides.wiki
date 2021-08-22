@@ -16,3 +16,7 @@ This page will be update as issues are found.
 - Navigation Bar cannot be removed. Physical navigation keys don't work.
 - Some users are unable to unhide the Navigation Bar after swiping down for hiding the Bar.
 - Some apps will show 2 Icons on the Start menu.
+
+
+
+### [Home](https://github.com/Empyreal96/W10M-16212-Guides/wiki)
