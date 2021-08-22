@@ -1,5 +1,6 @@
 # // Windows 10 Mobile Build 16212 Upgrade Guide (Universal Updater).
-## // Currently work in progress/not complete
+
+## // Currently work in progress/not complete. Updates will be applied frequently to this guide
 
 *Very important note to acknowledge:*
 *This is still PROOF OF CONCEPT, You will encounter some bugs/issues/lack of features! this is not a Daily Driver build!* 
@@ -8,7 +9,7 @@ I will not be responsible for any damage done to devices, as with all test build
 
 ### Tools needed:
 
-- [Universal Updater](https://www.youtube.com/watch?v=pFM27v2jCHk&ab_channel=WindOSFone)
+- [Universal Updater](https://www.youtube.com/watch?v=pFM27v2jCHk&ab_channel=WindOSFone) 
 
 - 16212 Cab Pack  (https://mega.nz/folder/4gIjAI6A#XjA5H3oP46pTZBhe2U1wgw) either rs_xbox or rs_iot)
 
@@ -43,22 +44,22 @@ I will not be responsible for any damage done to devices, as with all test build
 ## Non-x50 Device Guide:
 
 - Flash original FFU
-- Upgrade to 14393.xxxx
+- Upgrade to **14393.1066**
 - Interop Unlock your device and enable System access over MTP USB or deploy [Storage Explorer XAP](https://www.dropbox.com/s/90ca5ijef1tw9kb/Storage_Explorer.xap?dl=0) if you cannot use MTP
 - Navigate to `C:\EFIESP\Windows\System32\Boot` on the device and copy/replace `resetphone.efi` with the Production Dev Menu , backing up the original file.
-- Safely eject device, and shut down the device. Hold Vol - and Power to load the Dev Menu, enter Mass Storage Mode.
-- Apply Flight Signing Certificate and BCD edit (Replace F:\ with your device's EFIESP drive):
+- Shut Down the Device, when the manufacturer logo is shown, keep pressing **Volume -** button until Developer menu appears, then use **Power** button to select **USB Mass Storage Mode**
+- Apply Flight Signing Certificate and BCD edit (Replace F:\ with your device's MainOS drive):
 
-  - `bcdedit /store "F:\efi\microsoft\boot\bcd" /set {default} flightsigning on`
+  - `bcdedit /store "F:\EFIESP\efi\microsoft\boot\bcd" /set {default} flightsigning on`
 
-  - Copy `sbcpflighttoken.p7b` to `F:\efi\microsoft\boot\policies`
+  - Copy `sbcpflighttoken.p7b` to `F:\EFIESP\efi\microsoft\boot\policies`
   - Safely eject device, and boot normally
-- Set date to 2nd June 2017
+- Set date to **2nd June 2017**
 - Open Universal Updater and connect you Phone
-- Then choose to Manually select files. Navigate to where you keep 16212 cabs
+- Then choose to Manually select files. Find where you keep 16212 cabs
 - Wait for packages to filter to the Updater
-- *Before sending update to the device*: Copy the Shell cabs to the Universal Updater\device\Packages directory for your phone. (More on this below).
-- *Before sending update to the device*:  Make sure these 3 are NOT going to be pushed to the phone (read notes for a tip)
+- **Before sending update to the device**: Copy the Shell cabs to the Universal Updater\device\Packages directory for your phone. (More on this below).
+- **Before sending update to the device**:  Make sure these 3 are NOT going to be pushed to the phone (*read notes for a tip*)
   - `Microsoft.MICROSOFTPHONEFM.PlatformManifest.EFIESP.cab`
     `Microsoft.MICROSOFTPHONEFM.PlatformManifest.MainOS.cab`
     `Microsoft.MICROSOFTPHONEFM.PlatformManifest.UpdateOS.cab`
@@ -71,21 +72,19 @@ I will not be responsible for any damage done to devices, as with all test build
 - Flash original FFU
 - Interop Unlock your device and enable System access over MTP USB or deploy [Storage Explorer XAP](https://www.dropbox.com/s/90ca5ijef1tw9kb/Storage_Explorer.xap?dl=0).
 - Navigate to `C:\EFIESP\Windows\System32\Boot` on the device and copy/replace `resetphone.efi` with the Production Dev Menu 
-- Shut down the device. Hold Vol - and Power to load the Dev Menu, enter Mass Storage Mode.
-- Apply Flight Signing Certificate and BCD edit (Replace F:\ with your device's EFIESP drive):
-
-  - `bcdedit /store "F:\efi\microsoft\boot\bcd" /set {default} flightsigning on`
-
-  - Copy `sbcpflighttoken.p7b` to `F:\efi\microsoft\boot\policies`
+- Shut Down the Device, when the manufacturer logo is shown, keep pressing **Volume -** button until Developer menu appears, then use **Power** button to select **USB Mass Storage Mode**
+- Apply Flight Signing Certificate and BCD edit (Replace F:\ with your device's MainOS drive):
+  - `bcdedit /store "F:\EFIESP\efi\microsoft\boot\bcd" /set {default} flightsigning on`
+  - Copy `sbcpflighttoken.p7b` to `F:\EFIESP\efi\microsoft\boot\policies`
   - Safely eject device, and boot normally
-- Set Date to 4th August 2016
-- Manually update to 14393.xxxx including the RCS Removal cab when you push the update.. make sure to remove `Microsoft.MS_RCS_FEATURE_PACK.MainOS.cab` if it's already in your 14393 cab folder before deploying. Replace if it asks.
-- When 14393.xxx has installed, set the date to 2nd June 2017
+- Set Date to **4th August 2016**
+- Manually update to **14393.1066** including the **RCS Removal cab** when you push the update.. make sure to remove `Microsoft.MS_RCS_FEATURE_PACK.MainOS.cab` if it's already in your 14393 cab folder before deploying. Replace if it asks.
+- When 14393.1066 has installed, set the date to **2nd June 2017**
 - Open Universal Updater and connect you Phone
-- Then choose to Manually select files. Navigate to where you keep 16212 cabs
+- Then choose to Manually select files. Find where you keep 16212 cabs
 - Wait for packages to filter to the Updater
-- *Before sending update to the device*: Copy the Shell cabs to the Phone Updater/Universal Updater Packages directory for your phone. (More on this below).
-- *Before sending update to the device*:  Make sure these 3 are NOT going to be pushed to the phone
+- **Before sending update to the device**: Copy the Shell cabs to the Phone Updater/Universal Updater Packages directory for your phone. (More on this below).
+- **Before sending update to the device**:  Make sure these 3 are NOT going to be pushed to the phone
   - `Microsoft.MICROSOFTPHONEFM.PlatformManifest.EFIESP.cab`
     `Microsoft.MICROSOFTPHONEFM.PlatformManifest.MainOS.cab`
     `Microsoft.MICROSOFTPHONEFM.PlatformManifest.UpdateOS.cab`
@@ -108,6 +107,8 @@ If you receive error Preparing the update in the phone, send your "ImgUpd*.log" 
 
 - Use Device Portal over USB/Local Wifi to Install Interop Tools or W10M Group App to allow App Installation on device. Windows App Installer doesn't show/work.
 
+- After connecting to the Internet, some Apps will still update/install. This can take a while so let the phone complete app installation for better results.
+
   
 
 ## Update Errors
@@ -120,37 +121,31 @@ If you receive error Preparing the update in the phone, send your "ImgUpd*.log" 
 
 ## Shell Cabs:
 
-We can choose from 3 Packages: CShell XAML, CShell Splash, and Splash Shell. It's down to you what you want, just don't apply all 3 shells!
+We can choose from 3 Packages: CShell XAML, CShell Splash, and Splash Shell. It's down to you what you want, just don't apply all 3 shells! These are located in the "Merged" folder of the Downloaded Pack
 
 - Splash Shell - This is what everyone already uses, this is the 'normal'/'default' Start menu for W10M 15254 and below
 
-  `Microsoft.MS_SPLASHSHELL.MainOS.cab`
+  ````
+  Microsoft.MS_SPLASHSHELL.MainOS.cab
+  ````
 
 - CShell XAML - This is the CShell based on XAML start, it includes a new Action Center, Start Menu interactions etc.
 
-​       `Microsoft.MS_CSHELL.MainOS.cab`
-​       `Microsoft.MS_CSHELL.MainOS_Lang_en-US.cab`
-​       `Microsoft.MS_CSHELLXAMLSTART.MainOS.cab`
+      Microsoft.MS_CSHELL.MainOS.cab
+      Microsoft.MS_CSHELL.MainOS_Lang_en-US.cab
+      Microsoft.MS_CSHELLXAMLSTART.MainOS.cab
 
 - CShell Splash - This is based on Splash Shell but includes some small visual differences from CShell XAML, just no extra features.
 
-  `Microsoft.MS_CSHELL.MainOS.cab`
-  `Microsoft.MS_CSHELL.MainOS_Lang_en-US.cab`
-  `Microsoft.MS_CSHELLSPLASHSTART.MainOS.cab`
+  ```
+  Microsoft.MS_CSHELL.MainOS.cab
+  Microsoft.MS_CSHELL.MainOS_Lang_en-US.cab
+  Microsoft.MS_CSHELLSPLASHSTART.MainOS.cab
+  ```
+
+  
 
 
-
-## Known Issues
-
-- CShell sometime hangs
-- Phone may take a while to unlock after a long sleep/screen off time
-- Bluetooth "Pair device popup" and similar popups don't show
-- Developer Mode can't be enabled through Settings App
-- Hard Resetting breaks Action Center Toggles and Wallpaper
-- Unable to find a working MS Store, Use W10M Group App Instead
-- Performance varies on device/soc
-- Bugs in transparency/acrylic effects 
-- Cannot set wallpaper
 
 
 
