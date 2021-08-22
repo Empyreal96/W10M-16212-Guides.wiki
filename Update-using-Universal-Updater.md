@@ -19,7 +19,7 @@ I will not be responsible for any damage done to devices, as with all test build
 
 - Bootloader Locked (Relocking won't work, flash FFU and start from there if you are Unlocked)
 
-- Deploy from W10M build 10.0.14393.xxxx
+- Deploy from W10M build 10.0.14393.1066
 
 - Download [Production Signed Developer Menu](https://www.dropbox.com/s/fc207899up9hvci/developermenu.efi?dl=1), [Flight Signing Certificate](https://www.dropbox.com/s/d90jhculq3h7s0d/SbcpFlightToken.p7b?dl=1) and [RCS Feature Removal cab](https://www.dropbox.com/s/5yhu9jxg2ziy1wl/Microsoft.MS_RCS_FEATURE_PACK.MainOS.cab?dl=1)
 
