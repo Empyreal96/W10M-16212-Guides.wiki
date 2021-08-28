@@ -52,10 +52,10 @@ Make sure to enable Advanced Settings
   - Copy `sbcpflighttoken.p7b` to `F:\EFIESP\efi\microsoft\boot\policies`
   - Safely eject device, and boot normally
 - Set Date and Time to 4th August 2016
-- Update to 14393.16212      (This is just 14393.2551 but Including RCS Removal Cab)
+- Update to 14393.16212      (This is just 14393.1066 but Including RCS Feature Removal Cab)
 - After Updating to set date to 2nd June 2017
 - Open Phone Updater and connect you Phone
-- Then choose to upgrade to build 15063.16212
+- Then choose to upgrade to build 16212.1000
 - Wait for packages to be downloaded and send to your phone 
 - Continue and the Update should be pushed to the device and install.
 
@@ -66,7 +66,7 @@ Make sure to enable Advanced Settings
 Make sure to enable Advanced Settings 
 
 - Flash original FFU
-- Manually update to 14393.
+- Manually update to 14393.1066
 - Interop Unlock your device and enable System access over MTP USB or deploy [Storage Explorer XAP](https://www.dropbox.com/s/90ca5ijef1tw9kb/Storage_Explorer.xap?dl=0)  if you cannot use MTP
 - Navigate to `C:\EFIESP\Windows\System32\Boot` on the device and copy/replace `resetphone.efi` with the Production Dev Menu, Back up the original file.
 - Shut Down the Device, when the manufacturer logo is shown, keep pressing **Volume -** button until Developer menu appears, then use **Power** button to select **USB Mass Storage Mode**
@@ -76,7 +76,7 @@ Make sure to enable Advanced Settings
   - Safely eject device, and boot normally
 - Set Date to **2nd June 2017**
 - Open Phone Updater again and connect you Phone
-- Then choose to upgrade to build **15063.16212**
+- Then choose to upgrade to build **16212.1000**
 - Wait for packages to be downloaded and send to your phone 
 - Continue and the Update should be pushed to the device and install.
 
