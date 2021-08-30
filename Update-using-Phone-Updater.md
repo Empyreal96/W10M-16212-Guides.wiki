@@ -11,11 +11,9 @@ I will not be responsible for any damage done to devices, as with all test build
 
 ### Tools needed:
 
-- Phone Updater (Link soon)
+- [Phone Updater](https://www.dropbox.com/s/17qdeb5l6818taq/phoneupdater_05.27.6_iutool.zip?dl=1)
 
 - Bootloader Locked (Relocking won't work, flash FFU and start from there if you are Unlocked)
-
-- Deploy from W10M build 10.0.14393.xxxx
 
 - Download [Production Signed Developer Menu](https://www.dropbox.com/s/fc207899up9hvci/developermenu.efi?dl=1), [Flight Signing Certificate](https://www.dropbox.com/s/d90jhculq3h7s0d/SbcpFlightToken.p7b?dl=1) 
 
@@ -23,8 +21,6 @@ I will not be responsible for any damage done to devices, as with all test build
 
 ## Notes:
 
-- I recommend copying all cabs in your chosen pack int a single folder. i.e: copy the contents of "Merged" "mobilecore" and "retail"  into a single folder.
-- I recommend removing the 3 Platform Manifest cabs mentioned below from your cab pack for ease. 
 - A Hard reset is required to make Microsoft Edge work, but breaks Action Center and Developer Mode being active
 - Upgrading to 16212 with CShell XAML will cause any applications previously installed to not show on the Start menu. Only 'New' apps show
 - Microsoft Store does NOT work, we've tried several versions and no joy
