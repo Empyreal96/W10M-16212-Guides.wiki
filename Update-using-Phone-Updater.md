@@ -3,7 +3,11 @@
 *Very important note to acknowledge:*
 *This is still PROOF OF CONCEPT, You will encounter some bugs/issues/lack of features! this is not a Daily Driver build!* 
 
-I will not be responsible for any damage done to devices, as with all test builds there is a risk.
+I will not be responsible for any damage done to devices, as with all test builds there is a risk. 
+
+The 16212 update cabs are hosted by me on Dropbox, if you have issues with dead links let me know so I can fix the links and updater lists
+
+
 
 ### Please read [Known Issues (WIP)](https://github.com/Empyreal96/W10M-16212-Guides/wiki/Known-Issues) before continuing.
 
