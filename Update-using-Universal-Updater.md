@@ -7,6 +7,10 @@
 
 I will not be responsible for any damage done to devices, as with all test builds there is a risk.
 
+The 16212 update cabs are hosted by me on Dropbox, if you have issues with dead links let me know so I can fix the links and updater lists
+
+
+
 ### Please read [Known Issues (WIP)](https://github.com/Empyreal96/W10M-16212-Guides/wiki/Known-Issues) before continuing.
 
 ### Tools needed:
