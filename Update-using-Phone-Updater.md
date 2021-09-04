@@ -13,7 +13,7 @@ I will not be responsible for any damage done to devices, as with all test build
 
 ### Tools needed:
 
-- [Phone Updater](https://www.dropbox.com/s/17qdeb5l6818taq/phoneupdater_05.27.6_iutool.zip?dl=1)
+- [Phone Updater](https://www.dropbox.com/s/zsnob2a78zps03e/05.27.6_phoneupdater_iu_16212.zip?dl=1)
 
 - Bootloader Locked (Relocking won't work, flash FFU and start from there if you are Unlocked)
 
@@ -41,7 +41,7 @@ I will not be responsible for any damage done to devices, as with all test build
 
 Make sure to enable Advanced Settings 
 
-- Flash original FFU
+- Flash original FFU (Update to 10586.107 after, if you are on WP8.1)
 - Interop Unlock your device and enable System access over MTP USB **or** deploy [Storage Explorer XAP](https://www.dropbox.com/s/90ca5ijef1tw9kb/Storage_Explorer.xap?dl=0) if you cannot use MTP
 - Navigate to `C:\EFIESP\Windows\System32\Boot` on the device and copy/replace `resetphone.efi` with the Production Dev Menu , backing up the original file.
 - Shut Down the Device, when the manufacturer logo is shown, keep pressing **Volume -** button until Developer menu appears, then use **Power** button to select **USB Mass Storage Mode**
