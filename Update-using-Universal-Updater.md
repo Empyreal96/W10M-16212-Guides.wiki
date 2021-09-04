@@ -7,7 +7,7 @@
 
 I will not be responsible for any damage done to devices, as with all test builds there is a risk.
 
-The 16212 update cabs are hosted by me on Dropbox, if you have issues with dead links let me know so I can fix the links and updater lists
+**The 16212 update cabs are hosted by me on Dropbox/Mega, if you have issues with dead links let me know so I can fix the links and updater lists**
 
 
 
@@ -25,7 +25,7 @@ The 16212 update cabs are hosted by me on Dropbox, if you have issues with dead 
 
 - Deploy from W10M build 10.0.14393.1066
 
-- Download [Production Signed Developer Menu](https://www.dropbox.com/s/fc207899up9hvci/developermenu.efi?dl=1), [Flight Signing Certificate](https://www.dropbox.com/s/d90jhculq3h7s0d/SbcpFlightToken.p7b?dl=1) and [RCS Feature Removal cab](https://www.dropbox.com/s/5yhu9jxg2ziy1wl/Microsoft.MS_RCS_FEATURE_PACK.MainOS.cab?dl=1)
+- Download [Production Signed Developer Menu](https://www.dropbox.com/s/fc207899up9hvci/developermenu.efi?dl=1), [Flight Signing Enabler Script](https://github.com/Empyreal96/W10M-16212-Guides/blob/main/SimpleFlightEnabler.zip?raw=true) and [RCS Feature Removal cab](https://www.dropbox.com/s/5yhu9jxg2ziy1wl/Microsoft.MS_RCS_FEATURE_PACK.MainOS.cab?dl=1)
 
   
 
@@ -50,16 +50,11 @@ The 16212 update cabs are hosted by me on Dropbox, if you have issues with dead 
 ## Non-x50 Device Guide:
 
 - Flash original FFU
-- Upgrade to **14393.1066**
-- Interop Unlock your device and enable System access over MTP USB or deploy [Storage Explorer XAP](https://www.dropbox.com/s/90ca5ijef1tw9kb/Storage_Explorer.xap?dl=0) if you cannot use MTP
+- Upgrade to **14393.1066+**
+- Interop Unlock your device and enable System access over MTP USB **or** deploy [Storage Explorer XAP](https://www.dropbox.com/s/90ca5ijef1tw9kb/Storage_Explorer.xap?dl=0) if you cannot use MTP
 - Navigate to `C:\EFIESP\Windows\System32\Boot` on the device and copy/replace `resetphone.efi` with the Production Dev Menu , backing up the original file.
 - Shut Down the Device, when the manufacturer logo is shown, keep pressing **Volume -** button until Developer menu appears, then use **Power** button to select **USB Mass Storage Mode**
-- Apply Flight Signing Certificate and BCD edit (Replace F:\ with your device's MainOS drive):
-
-  - `bcdedit /store "F:\EFIESP\efi\microsoft\boot\bcd" /set {default} flightsigning on`
-
-  - Copy `sbcpflighttoken.p7b` to `F:\EFIESP\efi\microsoft\boot\policies`
-  - Safely eject device, and boot normally
+- Extract and run as Administrator [Flight Signing Enabler Script](https://github.com/Empyreal96/W10M-16212-Guides/blob/main/SimpleFlightEnabler.zip?raw=true) 
 - Set date to **2nd June 2017**
 - Open Universal Updater and connect you Phone
 - Then choose to Manually select files. Find where you keep 16212 cabs
@@ -79,10 +74,7 @@ The 16212 update cabs are hosted by me on Dropbox, if you have issues with dead 
 - Interop Unlock your device and enable System access over MTP USB or deploy [Storage Explorer XAP](https://www.dropbox.com/s/90ca5ijef1tw9kb/Storage_Explorer.xap?dl=0).
 - Navigate to `C:\EFIESP\Windows\System32\Boot` on the device and copy/replace `resetphone.efi` with the Production Dev Menu 
 - Shut Down the Device, when the manufacturer logo is shown, keep pressing **Volume -** button until Developer menu appears, then use **Power** button to select **USB Mass Storage Mode**
-- Apply Flight Signing Certificate and BCD edit (Replace F:\ with your device's MainOS drive):
-  - `bcdedit /store "F:\EFIESP\efi\microsoft\boot\bcd" /set {default} flightsigning on`
-  - Copy `sbcpflighttoken.p7b` to `F:\EFIESP\efi\microsoft\boot\policies`
-  - Safely eject device, and boot normally
+- Extract and run as Administrator [Flight Signing Enabler Script](https://github.com/Empyreal96/W10M-16212-Guides/blob/main/SimpleFlightEnabler.zip?raw=true) 
 - Set Date to **4th August 2016**
 - Manually update to **14393.1066** including the **RCS Removal cab** when you push the update.. make sure to remove `Microsoft.MS_RCS_FEATURE_PACK.MainOS.cab` if it's already in your 14393 cab folder before deploying. Replace if it asks.
 - When 14393.1066 has installed, set the date to **2nd June 2017**
