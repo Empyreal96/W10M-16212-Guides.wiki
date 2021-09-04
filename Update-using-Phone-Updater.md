@@ -31,7 +31,7 @@ I will not be responsible for any damage done to devices, as with all test build
 - No Silverlight (XAP) support
 - Use Device Portal to install an app like Interop, W10M Group App or UWP Package Installer to make installing apps easier
 - There is no Notification Gesture. tap the Notification bar to open.
-- If you are using Windows 8/8.1 you need [this bcdedit.exe from Windows 10](https://www.dropbox.com/s/8b95f9domg5sjkf/bcdedit.exe?dl=1)
+- If you are using Windows 8/8.1 and are NOT using the Flight Enabler Script you need [this bcdedit.exe from Windows 10](https://www.dropbox.com/s/8b95f9domg5sjkf/bcdedit.exe?dl=1)
 - Root Access is not yet supported
 - **DO NOT UNLOCK BOOTLOADER ONCE UPGRADED TO 16212, YOU WILL GET BSOD.**
 
@@ -48,12 +48,18 @@ Make sure to enable Advanced Settings
 - Extract and run as Administrator [Flight Signing Enabler Script](https://github.com/Empyreal96/W10M-16212-Guides/blob/main/SimpleFlightEnabler.zip?raw=true) 
 - Set Date and Time to 4th August 2016
 - Update to **14393.16212**      (This is just 14393.1066 but Including RCS Feature Removal Cab)
-- After Updating to set date to 2nd June 2017
+- After Updating to set date to 2nd June 2017. Enable Developer Mode BEFORE updating to allow installing Apps after.
 - Open Phone Updater and connect you Phone
 - Then choose to upgrade to build **16212.1000**
 - Wait for packages to be downloaded and send to your phone 
 - Continue and the Update should be pushed to the device and install.
 
+### Suggested Post-Install Actions/Notes
+- Interop Unlock is recommended, Interop Tools Beta v1.9 works atm
+- If the Production Developer Menu didn't persist after Update, Interop Unlock and re-copy it as above.
+- If you need to enable Developer Mode and have access to Mass Storage Mode, Use the [16212_Patches Script](https://github.com/Empyreal96/W10M-16212-Guides/raw/main/16212_Patch.cmd) to manually enable Developer Mode
+- Use Device Portal over USB/Local Wifi to Install Interop Tools or W10M Group App to allow App Installation on device. Windows App Installer doesn't show/work.
+- After connecting to the Internet, some Apps will still update/install. This can take a while so let the phone complete app installation for better results.
 
 
 ## Non-x50 Device Guide:
@@ -72,7 +78,12 @@ Make sure to enable Advanced Settings
 - Wait for packages to be downloaded and send to your phone 
 - Continue and the Update should be pushed to the device and install.
 
-
+### Suggested Post-Install Actions/Notes
+- Interop Unlock is recommended, Interop Tools Beta v1.9 works atm
+- If the Production Developer Menu didn't persist after Update, Interop Unlock and re-copy it as above.
+- If you need to enable Developer Mode and have access to Mass Storage Mode, Use the [16212_Patches Script](https://github.com/Empyreal96/W10M-16212-Guides/raw/main/16212_Patch.cmd) to manually enable Developer Mode
+- Use Device Portal over USB/Local Wifi to Install Interop Tools or W10M Group App to allow App Installation on device. Windows App Installer doesn't show/work.
+- After connecting to the Internet, some Apps will still update/install. This can take a while so let the phone complete app installation for better results.
 
 ### Errors:
 
@@ -83,19 +94,6 @@ If you receive error Preparing the update in the phone, send your "ImgUpd*.log" 
 - Explorer will open the log cab, extract ImgUpd*.log(s), then send here.
 
 - If you boot to a black screen (bootloop) you may have left the Platform Manifests, restore with WPInternals.
-
-
-
-## Recommendations after Upgrading
-
-- Use Device Portal over USB/Local Wifi to Install Interop Tools or W10M Group App to allow App Installation on device. Windows App Installer doesn't show/work.
-
-- After connecting to the Internet, some Apps will still update/install. This can take a while so let the phone complete app installation for better results.
-
-- 
-
-  
-
 
 
 ## Update Errors
@@ -124,17 +122,7 @@ We can choose from 3 Packages: CShell XAML, CShell Splash, and Splash Shell. It'
 
 Q) How to enable Developer Mode?
 
-A) Interop Unlock, and Apply this Registry Edit:
-
- ```
-[HKEY_LOCAL_MACHINE\RTSoft\Microsoft\Windows\CurrentVersion\AppModelUnlock]
-"AllowAllTrustedApps"=dword:00000001
-"AllowDevelopmentWithoutDevLicense"=dword:00000001
-
-[HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Windows\Appx]
-"AllowAllTrustedApps"=dword:00000001
-"AllowDevelopmentWithoutDevLicense"=dword:00000001
- ```
+A) Use the [16212_Patches](https://github.com/Empyreal96/W10M-16212-Guides/raw/main/16212_Patch.cmd) Script with the Device in Mass Storage Mode
 
 
 Q) Microsoft Edge doesn't work, how to fix?
