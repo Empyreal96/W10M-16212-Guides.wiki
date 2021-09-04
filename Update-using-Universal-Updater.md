@@ -23,7 +23,7 @@ I will not be responsible for any damage done to devices, as with all test build
 
 - Bootloader Locked (Relocking won't work, flash FFU and start from there if you are Unlocked)
 
-- Deploy from W10M build 10.0.14393.1066
+- Deploy from W10M build 10.0.14393.1066+
 
 - Download [Production Signed Developer Menu](https://www.dropbox.com/s/fc207899up9hvci/developermenu.efi?dl=1), [Flight Signing Enabler Script](https://github.com/Empyreal96/W10M-16212-Guides/blob/main/SimpleFlightEnabler.zip?raw=true) and [RCS Feature Removal cab](https://www.dropbox.com/s/5yhu9jxg2ziy1wl/Microsoft.MS_RCS_FEATURE_PACK.MainOS.cab?dl=1)
 
@@ -41,7 +41,7 @@ I will not be responsible for any damage done to devices, as with all test build
 - No Silverlight (XAP) support
 - Use Device Portal to install an app like Interop, W10M Group App or UWP Package Installer to make installing apps easier
 - There is no Notification Gesture. tap the Notification bar to open.
-- If you are using Windows 8/8.1 you need [this bcdedit.exe from Windows 10](https://www.dropbox.com/s/8b95f9domg5sjkf/bcdedit.exe?dl=1)
+- If you are using Windows 8/8.1 and not using the Flight Enabler Script, you need [this bcdedit.exe from Windows 10](https://www.dropbox.com/s/8b95f9domg5sjkf/bcdedit.exe?dl=1)
 - Root Access is not yet supported
 - **DO NOT UNLOCK BOOTLOADER ONCE UPGRADED TO 16212, YOU WILL GET BSOD.**
 
