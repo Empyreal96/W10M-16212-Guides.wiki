@@ -55,7 +55,7 @@ I will not be responsible for any damage done to devices, as with all test build
 - Navigate to `C:\EFIESP\Windows\System32\Boot` on the device and copy/replace `resetphone.efi` with the Production Dev Menu , backing up the original file.
 - Shut Down the Device, when the manufacturer logo is shown, keep pressing **Volume -** button until Developer menu appears, then use **Power** button to select **USB Mass Storage Mode**
 - Extract and run as Administrator [Flight Signing Enabler Script](https://github.com/Empyreal96/W10M-16212-Guides/blob/main/SimpleFlightEnabler.zip?raw=true) 
-- Set date to **2nd June 2017**
+- Set date to 2nd June 2017. Enable Developer Mode BEFORE updating to allow installing Apps after.
 - Open Universal Updater and connect you Phone
 - Then choose to Manually select files. Find where you keep 16212 cabs
 - Wait for packages to filter to the Updater
@@ -66,7 +66,12 @@ I will not be responsible for any damage done to devices, as with all test build
     `Microsoft.MICROSOFTPHONEFM.PlatformManifest.UpdateOS.cab`
 - Continue and the Update should be pushed to the device and install.
 
-
+### Suggested Post-Install Actions/Notes
+- Interop Unlock is recommended, Interop Tools Beta v1.9 works atm
+- If the Production Developer Menu didn't persist after Update, Interop Unlock and re-copy it as above.
+- If you need to enable Developer Mode and have access to Mass Storage Mode, Use the [16212_Patches Script](https://github.com/Empyreal96/W10M-16212-Guides/raw/main/16212_Patch.cmd) to manually enable Developer Mode
+- Use Device Portal over USB/Local Wifi to Install Interop Tools or W10M Group App to allow App Installation on device. Windows App Installer doesn't show/work.
+- After connecting to the Internet, some Apps will still update/install. This can take a while so let the phone complete app installation for better results.
 
 ## x50 Device Guide:
 
@@ -77,7 +82,7 @@ I will not be responsible for any damage done to devices, as with all test build
 - Extract and run as Administrator [Flight Signing Enabler Script](https://github.com/Empyreal96/W10M-16212-Guides/blob/main/SimpleFlightEnabler.zip?raw=true) 
 - Set Date to **4th August 2016**
 - Manually update to **14393.1066** including the **RCS Removal cab** when you push the update.. make sure to remove `Microsoft.MS_RCS_FEATURE_PACK.MainOS.cab` if it's already in your 14393 cab folder before deploying. Replace if it asks.
-- When 14393.1066 has installed, set the date to **2nd June 2017**
+- After Updating to set date to 2nd June 2017. Enable Developer Mode BEFORE updating to allow installing Apps after.
 - Open Universal Updater and connect you Phone
 - Then choose to Manually select files. Find where you keep 16212 cabs
 - Wait for packages to filter to the Updater
@@ -88,6 +93,12 @@ I will not be responsible for any damage done to devices, as with all test build
     `Microsoft.MICROSOFTPHONEFM.PlatformManifest.UpdateOS.cab`
 - Continue and the Update should be pushed to the device and install.
 
+### Suggested Post-Install Actions/Notes
+- Interop Unlock is recommended, Interop Tools Beta v1.9 works atm
+- If the Production Developer Menu didn't persist after Update, Interop Unlock and re-copy it as above.
+- If you need to enable Developer Mode and have access to Mass Storage Mode, Use the [16212_Patches Script](https://github.com/Empyreal96/W10M-16212-Guides/raw/main/16212_Patch.cmd) to manually enable Developer Mode
+- Use Device Portal over USB/Local Wifi to Install Interop Tools or W10M Group App to allow App Installation on device. Windows App Installer doesn't show/work.
+- After connecting to the Internet, some Apps will still update/install. This can take a while so let the phone complete app installation for better results.
 
 
 ### Errors:
@@ -98,14 +109,6 @@ If you receive error Preparing the update in the phone, send your "ImgUpd*.log" 
 - `getdulogs -o .\DevLogs.cab && .\DevLogs.cab`
 - Explorer will open the log cab, extract ImgUpd*.log(s), then send here.
 - If you boot to a black screen (bootloop) you may have left the Platform Manifests, restore with WPInternals.
-
-
-
-## Recommendations after Upgrading
-
-- Use Device Portal over USB/Local Wifi to Install Interop Tools or W10M Group App to allow App Installation on device. Windows App Installer doesn't show/work.
-
-- After connecting to the Internet, some Apps will still update/install. This can take a while so let the phone complete app installation for better results.
 
   
 
@@ -151,17 +154,7 @@ We can choose from 3 Packages: CShell XAML, CShell Splash, and Splash Shell. It'
 
 Q) How to enable Developer Mode?
 
-A) Interop Unlock, and Apply this Registry Edit:
-
- ```
-[HKEY_LOCAL_MACHINE\RTSoft\Microsoft\Windows\CurrentVersion\AppModelUnlock]
-"AllowAllTrustedApps"=dword:00000001
-"AllowDevelopmentWithoutDevLicense"=dword:00000001
-
-[HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Windows\Appx]
-"AllowAllTrustedApps"=dword:00000001
-"AllowDevelopmentWithoutDevLicense"=dword:00000001
- ```
+A) Use the [16212_Patches](https://github.com/Empyreal96/W10M-16212-Guides/raw/main/16212_Patch.cmd) Script with the Device in Mass Storage Mode
 
 
 Q) Microsoft Edge doesn't work, how to fix?
