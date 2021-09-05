@@ -133,8 +133,11 @@ A) For now we have to Hard Reset to fix Edge, but you will loose Action Center (
 
 Q) My Action Center Toggle are missing after Hard Reset, What can I do?
 
-A) No much at the moment, we are working on how to restore the toggles
+A) Go to "Settings > System > Notifications"
 
+Then de-select some quick access toggles to have only **two** rows of toggles, then open Action Center *(Reboot may be required)*
+
+(Only if you used XAML start)
 
 
 
