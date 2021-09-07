@@ -47,7 +47,7 @@ I will not be responsible for any damage done to devices, as with all test build
 
 
 
-## Non-x50 Device Guide:
+## Non-RCS Feature Devices:
 
 - Flash original FFU
 - Upgrade to **14393.1066+**
@@ -73,7 +73,7 @@ I will not be responsible for any damage done to devices, as with all test build
 - Use Device Portal over USB/Local Wifi to Install Interop Tools or W10M Group App to allow App Installation on device. Windows App Installer doesn't show/work.
 - After connecting to the Internet, some Apps will still update/install. This can take a while so let the phone complete app installation for better results.
 
-## x50 Device Guide:
+## RCS Feature Devices:
 
 - Flash original FFU
 - Interop Unlock your device and enable System access over MTP USB or deploy [Storage Explorer XAP](https://www.dropbox.com/s/90ca5ijef1tw9kb/Storage_Explorer.xap?dl=0).
