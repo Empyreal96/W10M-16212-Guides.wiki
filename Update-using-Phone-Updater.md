@@ -37,7 +37,7 @@ I will not be responsible for any damage done to devices, as with all test build
 
 
 
-## x50 Device Guide:
+## RCS Feature Devices:
 
 Make sure to enable Advanced Settings 
 
@@ -62,7 +62,7 @@ Make sure to enable Advanced Settings
 - After connecting to the Internet, some Apps will still update/install. This can take a while so let the phone complete app installation for better results.
 
 
-## Non-x50 Device Guide:
+## Non-RCS Feature Devices:
 
 Make sure to enable Advanced Settings 
 
