@@ -36,6 +36,9 @@ I will not be responsible for any damage done to devices, as with all test build
 - **DO NOT UNLOCK BOOTLOADER ONCE UPGRADED TO 16212, YOU WILL GET BSOD.**
 
 
+# Finding out what Guide to follow
+Use THIS Script to tell you if RCS Feature Pack is installed. (Link and notes soon)
+
 
 ## RCS Feature Devices:
 
