@@ -118,6 +118,7 @@ If you receive error Preparing the update in the phone, send your "ImgUpd*.log" 
   
 
 ## Update Errors
+For a full list of iutool errors, go [here](https://docs.microsoft.com/en-us/previous-versions//mt131833(v=vs.85)?redirectedfrom=MSDN)
 
 - **0x800b010a = Signature Verification Issue**: enable flight signing
 - **0x800b0101 = Incorrect Date and Time**: Change date
