@@ -37,7 +37,10 @@ I will not be responsible for any damage done to devices, as with all test build
 
 
 # Finding out what Guide to follow
-Use THIS Script to tell you if RCS Feature Pack is installed. (Link and notes soon)
+Use [THIS Script](https://github.com/Empyreal96/W10M-16212-Guides/raw/main/RCS_Checker.zip) to tell you if RCS Feature Pack is installed.
+- Plug device in to PC
+- Launch 'RCS_Checker.bat' as Administrator
+- Wait for result to print on-screen
 
 
 ## RCS Feature Devices:
