@@ -2,6 +2,7 @@
 
 This page will be update as issues are found.
 
+## General
 - CShell sometime hangs
 - Many apps may crash due to Multiple reasons. (Newer Interop Tools, MS Store and others)
 - Phone may take a while to unlock after a long sleep/screen off time
@@ -23,6 +24,12 @@ There are more issues than benefits with doing a Hard Reset, here I will list th
 - In most cases, Developer Menu does NOT Persist on a Hard Reset.
 - Action Center toggles will totally disappear.
 - Wallpaper gets unset, and cannot be changed.
+
+## Continuum Mode
+- If you connect to continnum and also keep using phone, the continuum start menu will be extremely buggy, and the phone start will also be glitch. (Restarting is the only solution)
+- If you start to open more than 5/6 apps in Continuum, there is a high chance it will crash and reboot the continuum session loosing all work/progress.
+- Resizing Windows are possible but resizing indicator which is shown when moving the cursor to corners of app container isn't shown.
+- Microsoft office apps were not resizable from some tests.
 
 
 ### [Home](https://github.com/Empyreal96/W10M-16212-Guides/wiki)
