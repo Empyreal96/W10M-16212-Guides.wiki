@@ -35,13 +35,6 @@ I will not be responsible for any damage done to devices, as with all test build
 - Root Access is not yet supported
 - **DO NOT UNLOCK BOOTLOADER ONCE UPGRADED TO 16212, YOU WILL GET BSOD.**
 
-*In Continuum Mode*
-- If you connect to continnum and also keep using phone, the continuum start menu will be extremely buggy, and the phone start will also be glitch. (Restarting is the only solution)
-- If you start to open more than 5/6 apps in Continuum, there is a high chance it will crash and reboot the continuum session loosing all work/progress.
-- Resizing Windows are possible but resizing indicator which is shown when moving the cursor to corners of app container isn't shown.
-- Microsoft office apps were not resizable from some tests.
-
-
 
 # Finding out what Guide to follow
 Use [This RCS Checker Script](https://github.com/Empyreal96/W10M-16212-Guides/raw/main/RCS_Checker.zip) to tell you if RCS (Rich Communication Services) Feature Pack is installed.
