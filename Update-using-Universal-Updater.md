@@ -1,6 +1,6 @@
 # Windows 10 Mobile Build 16212 Upgrade Guide (Universal Updater).
 
-## Currently work in progress/not complete. Updates will be applied frequently to this guide
+## Currently work in progress, Updates will be applied frequently to this guide
 
 *Very important note to acknowledge:*
 *This is still PROOF OF CONCEPT, You will encounter some bugs/issues/lack of features! this is not a Daily Driver build!* 
