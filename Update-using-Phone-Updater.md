@@ -36,8 +36,9 @@ I will not be responsible for any damage done to devices, as with all test build
 - **DO NOT UNLOCK BOOTLOADER ONCE UPGRADED TO 16212, YOU WILL GET BSOD.**
 
 
-# Finding out what Guide to follow
-Use [This RCS Checker Script](https://github.com/Empyreal96/W10M-16212-Guides/raw/main/RCS_Checker.zip) to tell you if RCS (Rich Communication Services) Feature Pack is installed.
+# Start: Finding out what Guide to follow
+Use [This RCS Checker Script](https://github.com/Empyreal96/W10M-16212-Guides/raw/main/RCS_Checker.zip) to tell you if RCS (Rich Communication Services) Feature Pack is installed. *There is a possibility that some devices will suffer an IPOverUSB bug or something that prevents device logs being fetched*
+
 - Plug device in to PC
 - Launch 'RCS_Checker.bat' as Administrator
 - Wait for result to print on-screen
