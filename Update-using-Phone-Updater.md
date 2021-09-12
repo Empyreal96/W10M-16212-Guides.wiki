@@ -43,6 +43,9 @@ Use [This RCS Checker Script](https://github.com/Empyreal96/W10M-16212-Guides/ra
 - Launch 'RCS_Checker.bat' as Administrator
 - Wait for result to print on-screen
 
+The reason RCS Feature Pack causes issues, is because `Microsoft.MS_RCS_FEATURE_PACK.MainOS.cab` is merged into `Microsoft.mobilecore.prod.mainod.cab` in 10.0.16212 so conflicts will happen the update is processing files to replace.
+
+
 
 ## RCS Feature Devices:
 
