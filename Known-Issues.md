@@ -22,7 +22,7 @@ There are more issues than benefits with doing a Hard Reset, here I will list th
 
 - Unable to re-enable Developer Mode features (Sideloading, Device Portal, Debugging) as no access to Mass Storage.
 - In most cases, Developer Menu does NOT Persist on a Hard Reset.
-- Action Center toggles will totally disappear.
+- Action Center toggles will totally disappear. (See FAQ for how to restore the toggles)
 - Wallpaper gets unset, and cannot be changed.
 
 ## Continuum Mode
