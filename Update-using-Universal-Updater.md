@@ -43,8 +43,8 @@ I will not be responsible for any damage done to devices, as with all test build
 - **DO NOT UNLOCK BOOTLOADER ONCE UPGRADED TO 16212, YOU WILL GET BSOD.**
 
 
-# Start: Finding out what Guide to follow
-Universal Updater will ask you, when needed, if you want to remove the Rich Communication Services (RCS)
+# Note on Rich Communication Service (RCS)
+Universal Updater will ask you, when needed, if you want to remove the Rich Communication Services (RCS). This is because the RCS Feature Pack `Microsoft.MS_RCS_FEATURE_PACK.MainOS.cab` is merged into `Microsoft.mobilecore.prod.mainod.cab` so conflicts will happen the update is processing files to replace.
 
 
 
