@@ -13,7 +13,7 @@ Guides for installing prerelease build Windows 10 Mobile build 16212, These are 
 ### [FAQ](https://github.com/Empyreal96/W10M-16212-Guides/wiki/FAQ)
 
 
-## Not Supported/Recommended Guides
+# Not Supported/Recommended Guides
 
-### Upgrade With Unlocked Bootloader (Coming Soon)
+### [Upgrade With Unlocked Bootloader](https://github.com/Empyreal96/W10M-16212-Guides/wiki/Update-with-Unlocked-Bootloader-(Not-Recommended))
 
