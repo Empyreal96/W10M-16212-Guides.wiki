@@ -1,6 +1,6 @@
-# Windows 10 Mobile Build 16212 Upgrade Guide (Universal Updater).
+# Windows 10 Mobile Build 16212 Unlocked BL Upgrade Guide (Universal Updater).
 
-### This guide is for "Advanced" users as it involves Unlocking the bootloader, Unsigned Developer Menu and including Platfor Manifests which is not recommended. 
+### This guide is for "Advanced" users as it involves Unlocking the bootloader, Unsigned Developer Menu and including Platform Manifests which is not recommended. 
 
 *Very important note to acknowledge:*
 *This is still PROOF OF CONCEPT, You will encounter some bugs/issues/lack of features! this is not a Daily Driver build!* 
@@ -18,7 +18,7 @@ I will not be responsible for any damage done to devices, as with all test build
 
 - iutool/getdulogs for if errors happen
 
-- Bootloader Locked (Relocking won't work, flash FFU and start from there if you are Unlocked)
+- WPInternals (Latest Recommended)
 
 
 - Download [Developer Menu Installer](https://www.dropbox.com/s/d894hg852ag5hgo/Developer%20Menu%20Installer%20V2.zip?dl=0), [Flight Signing Enabler Script](https://github.com/Empyreal96/W10M-16212-Guides/blob/main/SimpleFlightEnabler.zip?raw=true) 
@@ -35,9 +35,9 @@ I will not be responsible for any damage done to devices, as with all test build
 - No Silverlight (XAP) support
 - Use Device Portal to install an app like Interop, W10M Group App or UWP Package Installer to make installing apps easier
 - There is no Notification Gesture. tap the Notification bar to open.
-- If you are using Windows 8/8.1 and not using the Flight Enabler Script, you need [this bcdedit.exe from Windows 10](https://www.dropbox.com/s/8b95f9domg5sjkf/bcdedit.exe?dl=1)
+- If you are using Windows 8/8.1 and using the Flight Enabler Script, you need [this bcdedit.exe from Windows 10](https://www.dropbox.com/s/8b95f9domg5sjkf/bcdedit.exe?dl=1)
 - Root Access is not yet supported
-- **DO NOT UNLOCK BOOTLOADER ONCE UPGRADED TO 16212, YOU WILL GET BSOD.**
+- **DO NOT UNLOCK/RELOCK BOOTLOADER ONCE UPGRADED TO 16212, YOU WILL GET BSOD.**
 
 
 # Note on Rich Communication Service (RCS)
