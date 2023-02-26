@@ -28,8 +28,6 @@ I will not be responsible for any damage done to devices, as with all test build
 
 ## Notes:
 
-- I recommend copying all cabs in your chosen pack into a single folder. i.e: copy the contents of "Merged" "mobilecore" and "retail"  into a single folder.
-- I recommend removing the 3 Platform Manifest cabs mentioned below from your cab pack for ease. 
 - A Hard reset is required to make Microsoft Edge work, but breaks Action Center and Developer Mode being active
 - Upgrading to 16212 with CShell XAML will cause any applications previously installed to not show on the Start menu. Only 'New' apps show
 - Microsoft Store does NOT work, we've tried several versions and no joy
