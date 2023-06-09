@@ -16,6 +16,8 @@ This page will be update as issues are found.
 - Navigation Bar cannot be removed. Physical navigation keys don't work.
 - Some users are unable to unhide the Navigation Bar after swiping down for hiding the Bar.
 - Some apps will show 2 Icons on the Start menu.
+- If you get **"Boot configuration data store could not be opened"** when modifying the BCD, make sure to boot the phone normally into W10M and shut down safely a few times, then boot straight to mass storage mode from boot. (not triggering reboot to mass storage while phone is booted)
+- Dual SIM phones have issues calling and messaging from second sim.
 
 ## Hard Resetting
 There are more issues than benefits with doing a Hard Reset, here I will list the issues.
@@ -30,6 +32,7 @@ There are more issues than benefits with doing a Hard Reset, here I will list th
 - If you start to open more than 5/6 apps in Continuum, there is a high chance it will crash and reboot the continuum session loosing all work/progress.
 - Resizing Windows are possible but resizing indicator which is shown when moving the cursor to corners of app container isn't shown.
 - Microsoft office apps were not resizable from some tests.
+- Setting a PIN and using Continuum can break apps opening when in Continuum mode.
 
 
 ### [Home](https://github.com/Empyreal96/W10M-16212-Guides/wiki)
