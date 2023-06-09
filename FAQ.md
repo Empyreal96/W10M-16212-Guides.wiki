@@ -12,7 +12,9 @@ A) Use the [16212_Patches](https://github.com/Empyreal96/W10M-16212-Guides/raw/m
 
 A) For now we have to Hard Reset to fix Edge, but you will loose Action Center (See FAQ)
 
+### Q) Edge and other apps are missing after reset or installation, how to fix?
 
+A) - When performing a reset and during first install, make sure you set the date back to 2nd June 2017 and do not connect to WiFi/internet during setup.
 
 ### Q) My Action Center Toggle are missing after Hard Reset, What can I do?
 
