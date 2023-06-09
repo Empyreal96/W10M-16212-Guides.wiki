@@ -89,6 +89,8 @@ For a full list of iutool errors, go [here](https://docs.microsoft.com/en-us/pre
 - **0x800b010a = Signature Verification Issue**: enable flight signing
 - **0x800b0101 = Incorrect Date and Time**: Change date
 - **0x80188306 = File Collision Detected or Files Not Found**: Include the RCS cab when updating to 14393 and/or Make sure cab list is complete and matches InstalledPackages.csv.
+- **0x802A0006 =** Try with another PC. 
+- **0x80004005 = E_FAIL:** Reboot the phone and try again.
 
 
 
