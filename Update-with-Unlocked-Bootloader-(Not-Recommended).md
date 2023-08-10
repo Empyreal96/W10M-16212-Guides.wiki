@@ -57,7 +57,7 @@ Universal Updater will ask you, when needed, if you want to remove the Rich Comm
 - Set date to **2nd June 2017**. Enable Developer Mode **BEFORE** updating to allow installing Apps after.
 - Open Universal Updater and connect you Phone
 - When device is detected, select **10.0.16212.1000**
-- You need to make sure any **`Microsoft.MICROSOFTPHONEFM.PlatformManifest.*.cab`** is **INCLUDED** with Packages being pushed before pushing the update.
+- You need to make sure any **`Microsoft.MICROSOFTPHONEFM.PlatformManifest.*.cab`** is **NOT INCLUDED** with Packages being pushed before pushing the update.
 - You will be asked if you want **CShell features**, choose *Yes* of you want to test CShell, *No* if you want the default W10M start menu.
 - Wait for packages to filter to the Updater
 - Continue and the Update should be pushed to the device and install
